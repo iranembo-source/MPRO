@@ -1,6 +1,6 @@
 {
-  "name": "Remix بازنویس زیرنویس فارسی",
-  "description": "بازنویسی حرفه‌ای زیرنویس‌های SRT از ترجمه‌ی ماشینی به فارسی طبیعی، روان و استاندارد با حفظ کامل زمان‌بندی و تگ‌ها.",
+  "name": "آزادگیت | کلاینت ضدسانسور و میزکار VPN",
+  "description": "اپلیکیشن VPN/پروکسی ضدسانسور فارسی و راست‌به‌چپ با هسته‌ی sing-box و Xray-core، تست هم‌زمان سرورها، امتیازدهی ترکیبی، خزانه رمزنگاری‌شده و کد کامل اندروید Kotlin.",
   "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"

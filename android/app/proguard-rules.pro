@@ -1,0 +1,2 @@
+-keep class org.shahvpn.vpn.** { *; }
+-keep class io.nekohasekai.libbox.** { *; }
