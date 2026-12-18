@@ -1,0 +1,8 @@
+{
+  "name": "Remix بازنویس زیرنویس فارسی",
+  "description": "بازنویسی حرفه‌ای زیرنویس‌های SRT از ترجمه‌ی ماشینی به فارسی طبیعی، روان و استاندارد با حفظ کامل زمان‌بندی و تگ‌ها.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
